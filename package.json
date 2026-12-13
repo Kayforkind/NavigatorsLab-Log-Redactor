@@ -1,0 +1,14 @@
+{
+  "name": "500-log-redactor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "T184 Log Redactor — standalone local MVP",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test test.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

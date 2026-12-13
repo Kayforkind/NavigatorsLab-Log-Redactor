@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' blob: data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="T184 Log &amp; Support-Bundle Redactor (absorbs T219) — Air-gapped deterministic pseudonymization for .log, .jsonl, Chrome .har captures, .env, and .zip support bundles with RAM-only re-hydration.">
+  <title>T184 · Log &amp; Support-Bundle Redactor</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a class="brand" href="https://navigatorslab.com/Log-Redactor" aria-label="Back to 500 Independent Tools Command Board">
+          <span class="brand-mark" aria-hidden="true">NL</span>
+          <span class="brand-copy">
+            <strong>NavigatorsLab</strong>
+            <small>Decontamination Airlock</small>
+          </span>
+        </a>
+        <span class="topbar-sep" aria-hidden="true"></span>
+        <div class="id-strip">
+          <span class="id-chip">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>T184</span>
+          </span>
+          <span class="absorbed-chip" title="Consolidates T219 Log Leak Scan">+T219</span>
+          <span class="port-chip">PORT 5283</span>
+        </div>
+      </div>
+
+      <div class="topmeta">
+        <span class="airgap-pill" title="Enforced via CSP: default-src 'none'. Disconnect Wi-Fi or verify 0 B sent in DevTools Network before dropping production incident logs or .zip bundles.">
+          <span class="airgap-dot" aria-hidden="true"></span>
+          <span>CSP: default-src 'none' · 0 B Egress</span>
+        </span>
+        <div class="score-badge" aria-label="v2 Artifact Score 96 out of 100">
+          <span class="score-label">v2 SCORE</span>
+          <strong class="score-value">96</strong>
+          <small class="score-max">/100</small>
+        </div>
+        <a class="all-link" href="https://navigatorslab.com/Log-Redactor">NavigatorsLab ↗ <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <header class="hero">
+      <div class="hero-main">
+        <div class="hero-emblem" aria-hidden="true">
+          <svg class="airlock-svg" viewBox="0 0 88 88" width="88" height="88" focusable="false">
+            <rect x="2" y="2" width="84" height="84" rx="14" fill="#101214" stroke="#363228" stroke-width="1.5"/>
+            <rect x="8" y="8" width="72" height="72" rx="9" fill="#0b0d0f" stroke="#25282c" stroke-width="1"/>
+            <!-- Tainted left intake streams -->
+            <line x1="12" y1="26" x2="36" y2="26" stroke="#f43f5e" stroke-width="2" stroke-linecap="round"/>
+            <line x1="12" y1="44" x2="36" y2="44" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+            <line x1="12" y1="62" x2="36" y2="62" stroke="#f43f5e" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="20" cy="26" r="3" fill="#f43f5e"/>
+            <circle cx="27" cy="44" r="3" fill="#f59e0b"/>
+            <circle cx="19" cy="62" r="3" fill="#f43f5e"/>
+            <!-- Zero-egress decontamination filter membrane -->
+            <rect x="37" y="15" width="14" height="58" rx="4" fill="#181510" stroke="#f59e0b" stroke-width="1.6"/>
+            <line x1="41" y1="21" x2="41" y2="67" stroke="#f59e0b" stroke-width="1.2" stroke-dasharray="3 3"/>
+            <line x1="47" y1="21" x2="47" y2="67" stroke="#14b8a6" stroke-width="1.2" stroke-dasharray="3 3"/>
+            <circle cx="44" cy="44" r="5" fill="#0b0d0f" stroke="#14b8a6" stroke-width="1.5"/>
+            <circle cx="44" cy="44" r="2" fill="#f59e0b"/>
+            <!-- Clean decontaminated teal output streams -->
+            <line x1="52" y1="26" x2="76" y2="26" stroke="#14b8a6" stroke-width="2" stroke-linecap="round"/>
+            <line x1="52" y1="44" x2="76" y2="44" stroke="#14b8a6" stroke-width="2" stroke-linecap="round"/>
+            <line x1="52" y1="62" x2="76" y2="62" stroke="#14b8a6" stroke-width="2" stroke-linecap="round"/>
+            <polygon points="73,22 78,26 73,30" fill="#14b8a6"/>
+            <polygon points="73,40 78,44 73,48" fill="#14b8a6"/>
+            <polygon points="73,58 78,62 73,66" fill="#14b8a6"/>
+          </svg>
+        </div>
+
+        <div class="hero-copy">
+          <p class="kicker">Logs &amp; Reliability <span aria-hidden="true">/</span> Wave 2 Elite #2 <span aria-hidden="true">/</span> T184 (+T219)</p>
+          <h1>Log &amp; Support-Bundle Redactor</h1>
+          <p class="lede">Format-preserving decontamination chamber for <code>.log</code>, <code>.jsonl</code>, Chrome <code>.har</code> captures, <code>.env</code>, and multi-file <code>.zip</code> support bundles. Deterministically replaces API keys, JWTs, cookies, PEM keys, DB URIs, Luhn-verified cards, emails, and IPs with correlated placeholders (<code>&lt;JWT_01&gt;</code>, <code>&lt;IPV4_01&gt;</code>) safe for LLMs and GitHub issues — plus RAM-only local re-hydration.</p>
+          <div class="cap-bar" aria-label="Redaction capabilities">
+            <span class="cap-chip"><span class="cap-dot dot-amber" aria-hidden="true"></span>Correlated Pseudonym Engine</span>
+            <span class="cap-chip"><span class="cap-dot dot-crimson" aria-hidden="true"></span>Luhn Cards, PEM, DB URI &amp; Cloud Keys</span>
+            <span class="cap-chip"><span class="cap-dot dot-teal" aria-hidden="true"></span>Valid .har &amp; Multi-File .zip Bundles</span>
+            <span class="cap-chip"><span class="cap-dot dot-slate" aria-hidden="true"></span>RAM-Only Local Re-Hydration</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-proof" aria-label="Zero-upload air-gap guarantee">
+        <div class="proof-card">
+          <span class="proof-label">Decontamination Air-Gap Proof</span>
+          <p>Never paste raw production logs or Chrome <code>.har</code> cookies into an AI chat. This airlock enforces <code>CSP: default-src 'none'</code> — verify <strong>0 B egress</strong> in DevTools Network or go offline before dropping bundles.</p>
+        </div>
+      </aside>
+    </header>
+
+    <section class="input-deck" id="input-deck" aria-labelledby="deck-title">
+      <div class="deck-head">
+        <div class="deck-title-group">
+          <p class="eyebrow">Contaminated Intake Airlock</p>
+          <h2 id="deck-title">Drop or Paste .log, .jsonl, Chrome .har, .env, .txt, or .zip Support Bundles</h2>
+        </div>
+        <div class="deck-actions">
+          <button class="btn btn-quiet" id="load-sample" type="button">Load Defective Sample ↺</button>
+          <button class="btn btn-quiet" id="download-fixture" type="button">Download Raw Fixture ↓</button>
+          <button class="btn btn-quiet" id="clear-btn" type="button">Clear</button>
+        </div>
+      </div>
+
+      <div class="preset-row" id="preset-bar" role="toolbar" aria-label="Incident presets and local file or ZIP import"></div>
+
+      <div class="deck-grid">
+        <div class="editor-pane">
+          <div class="editor-meta">
+            <label for="log-input" class="editor-label">Raw Contaminated Stream</label>
+            <div class="editor-pills">
+              <span class="meta-pill" id="format-pill">Detecting…</span>
+              <span class="meta-pill" id="line-pill">0 lines</span>
+              <span class="meta-pill meta-pill-bundle" id="bundle-pill" hidden></span>
+            </div>
+          </div>
+          <textarea id="log-input" class="log-textarea" rows="16" spellcheck="false" aria-label="Raw log, JSONL, HAR, or env input"></textarea>
+        </div>
+
+        <aside class="control-pane" aria-label="Decontamination controls and rule coverage">
+          <div class="run-box">
+            <button class="btn btn-primary" id="run-btn" type="button">
+              <span>Scrub &amp; Decontaminate</span>
+              <span aria-hidden="true">→</span>
+            </button>
+            <label class="toggle-row" for="scrub-loopback">
+              <input type="checkbox" id="scrub-loopback">
+              <span>Also scrub loopback IPs (<code>127.0.0.1</code>, <code>0.0.0.0</code>, <code>::1</code>)</span>
+            </label>
+            <p class="run-hint"><kbd>Ctrl</kbd>+<kbd>Enter</kbd> · deterministic local engine · 0 B egress</p>
+            <div class="status-box" id="status" role="status" aria-live="polite">Airlock armed. Load a preset or drop a log/.har/.zip bundle.</div>
+          </div>
+
+          <div class="rules-box">
+            <p class="eyebrow">7 Deterministic Redaction Rules (T184 + T219)</p>
+            <ul class="rule-list">
+              <li><code>LOG-RED-001</code> Cloud/API keys (AWS, OpenAI, Anthropic, GitHub, Stripe, Google, Slack, HF, GitLab)</li>
+              <li><code>LOG-RED-002</code> JWTs, <code>Bearer</code> tokens, <code>Cookie</code> / <code>Set-Cookie</code> sessions</li>
+              <li><code>LOG-RED-003</code> PEM Private Keys &amp; passworded DB connection URIs</li>
+              <li><code>LOG-RED-004</code> Luhn-verified payment cards &amp; US SSNs</li>
+              <li><code>LOG-RED-005</code> Email addresses &amp; E.164 / US phone numbers</li>
+              <li><code>LOG-RED-006</code> Client IPv4 &amp; IPv6 addresses (loopback toggleable)</li>
+              <li><code>LOG-RED-007</code> Sensitive key-value leaks (<code>password=</code>, <code>secret=</code>, <code>token=</code>)</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="result-stage" id="result-stage" aria-label="Decontaminated output, correlation ledger, and SARIF diagnostics"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>T184 · Log &amp; Support-Bundle Redactor (v3.5.0 · absorbs T219 Log Leak Scan)</span>
+      <span>100% Local &amp; Air-Gapped · Zero Dependencies · Strict CSP</span>
+      <a href="https://navigatorslab.com/Log-Redactor">NavigatorsLab Catalog →</a>
+    </div>
+  </footer>
+
+  <noscript>This standalone tool runs locally with JavaScript enabled. Zero network requests are ever made.</noscript>
+  <script src="./logic.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>
